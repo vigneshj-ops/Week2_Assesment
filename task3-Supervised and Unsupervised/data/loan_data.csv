@@ -1,0 +1,501 @@
+application_date,age,income,loan_amount,credit_score,education,employment_type,property_area,approved
+09-06-2024,25,62926,173448,615,High School,Salaried,Urban,0
+09-07-2024,55,26330,74072,789,Master,Salaried,Semiurban,1
+18-04-2026,50,32725,36307,645,Bachelor,Self-employed,Semiurban,0
+30-09-2025,40,111843,124457,748,Master,Self-employed,Semiurban,1
+31-01-2024,40,36677,161888,684,Master,Salaried,Rural,0
+20-09-2025,59,40871,200892,653,High School,Salaried,Urban,0
+16-05-2024,24,105412,143233,562,Master,Unemployed,Rural,0
+25-02-2025,52,128911,103273,669,Bachelor,Self-employed,Urban,1
+08-02-2024,30,39226,79809,579,High School,Salaried,Semiurban,1
+31-03-2024,25,56899,120515,743,Master,Salaried,Rural,1
+12-05-2024,44,72514,106533,779,Master,Salaried,Rural,1
+09-03-2025,64,103031,74322,628,Bachelor,Salaried,Semiurban,1
+08-04-2025,54,43289,212194,700,Bachelor,Self-employed,Semiurban,0
+18-12-2024,55,59604,200333,633,Bachelor,Salaried,Urban,1
+12-09-2025,53,82101,171122,,Bachelor,Salaried,Semiurban,0
+21-12-2025,56,74565,78562,730,Bachelor,Self-employed,Rural,0
+29-12-2025,44,56725,158476,677,Bachelor,Unemployed,Rural,1
+02-08-2025,26,62056,148783,793,Bachelor,Self-employed,Semiurban,1
+29-06-2025,58,34752,139915,649,High School,Salaried,Urban,0
+06-05-2025,41,59760,176235,745,Master,Salaried,Semiurban,1
+25-08-2024,,59139,148592,686,Master,Salaried,Urban,1
+01-05-2025,37,70108,153301,732,Master,Salaried,Urban,0
+11-01-2024,29,52783,148661,651,High School,Salaried,Urban,0
+24-08-2026,62,75374,135336,677,Bachelor,Salaried,Semiurban,0
+05-01-2025,56,87280,39737,672,Bachelor,,Urban,1
+26-01-2026,49,68419,123763,626,High School,Self-employed,Urban,0
+14-08-2026,39,72739,94971,723,High School,Unemployed,Urban,1
+11-05-2025,58,66169,62407,722,Bachelor,Salaried,Rural,1
+11-05-2026,45,65002,195682,,Master,Salaried,Semiurban,0
+24-04-2025,40,49126,197805,780,High School,Salaried,Urban,1
+12-05-2024,,71963,181165,774,Master,Salaried,Urban,0
+27-01-2024,31,62860,131485,656,Bachelor,Salaried,Semiurban,1
+15-05-2024,25,111050,180778,704,Master,Salaried,Urban,0
+31-07-2026,45,99614,120542,639,Bachelor,Self-employed,Semiurban,0
+20-04-2025,60,73489,129126,682,Bachelor,Salaried,Semiurban,0
+15-11-2024,23,48213,70794,641,Bachelor,Unemployed,Rural,0
+22-03-2025,59,40527,137865,785,PhD,Salaried,Urban,1
+12-09-2024,58,91205,122717,704,Bachelor,Salaried,Semiurban,1
+20-05-2026,33,70780,61381,666,Bachelor,Salaried,Urban,1
+26-09-2026,49,75563,117696,758,Bachelor,Salaried,Rural,1
+25-03-2024,28,,116412,539,Master,Salaried,Rural,0
+19-12-2025,55,85404,200890,549,High School,Unemployed,Semiurban,0
+01-12-2024,52,74997,160240,732,Bachelor,Salaried,Semiurban,0
+17-02-2024,36,40571,120515,684,Bachelor,Salaried,Urban,0
+11-07-2026,24,54626,131195,696,PhD,Salaried,Rural,1
+02-03-2024,64,70802,121990,594,Bachelor,Salaried,Semiurban,0
+24-07-2024,41,66154,110869,,Bachelor,Salaried,Urban,1
+26-01-2024,61,58572,71291,810,PhD,,Semiurban,1
+16-04-2025,51,62723,113203,734,Bachelor,Self-employed,Semiurban,1
+22-08-2025,56,59456,86426,691,High School,Salaried,Rural,0
+16-11-2024,55,68356,63736,651,High School,Salaried,Semiurban,0
+12-03-2024,29,97373,143005,654,High School,Self-employed,Semiurban,1
+26-04-2024,37,18000,137607,542,High School,Self-employed,Semiurban,0
+22-07-2026,42,59789,39598,,Bachelor,Salaried,Urban,1
+16-03-2026,43,68883,114479,735,Master,Salaried,Urban,0
+25-07-2026,22,71512,164807,578,Master,Salaried,Urban,0
+14-06-2025,45,56818,167665,637,High School,Salaried,Rural,1
+30-06-2025,27,26352,166163,605,Bachelor,Salaried,Semiurban,0
+24-02-2026,54,72216,,617,High School,Self-employed,Semiurban,1
+08-09-2025,51,103002,81973,683,PhD,Salaried,Urban,1
+12-03-2025,,31255,71234,545,High School,Self-employed,Urban,0
+18-10-2024,54,84004,135507,720,Bachelor,Salaried,Semiurban,0
+30-04-2025,37,57772,137068,729,Bachelor,Self-employed,Urban,1
+04-03-2024,64,63651,177930,664,Bachelor,Self-employed,Urban,1
+11-07-2024,39,41836,169499,519,Bachelor,Salaried,Rural,1
+07-01-2026,35,57642,114050,615,Master,Salaried,Urban,0
+18-05-2026,61,93601,64011,760,High School,Salaried,Urban,1
+11-04-2024,37,77818,,499,Master,Self-employed,Semiurban,0
+06-04-2024,24,103111,129775,657,Bachelor,Salaried,Rural,0
+26-03-2024,42,90903,110906,603,Master,Salaried,Urban,0
+02-03-2026,56,74660,93995,732,Master,Salaried,Rural,0
+07-11-2024,29,103367,131380,636,PhD,Self-employed,Rural,0
+22-11-2024,41,74658,97322,706,High School,Salaried,Semiurban,1
+13-01-2024,26,83216,91737,717,Bachelor,Salaried,Semiurban,1
+30-08-2026,51,58475,134015,799,,Unemployed,Semiurban,1
+10-03-2025,42,66464,101910,667,Bachelor,Salaried,Semiurban,1
+08-03-2026,35,49657,130985,,Bachelor,Self-employed,Semiurban,1
+08-12-2025,31,86771,132294,583,PhD,Salaried,Semiurban,0
+21-05-2024,46,39077,68726,757,PhD,Salaried,Urban,1
+12-03-2026,51,82212,,631,Bachelor,Self-employed,Urban,1
+04-07-2025,63,60806,184700,644,Bachelor,Self-employed,Semiurban,0
+27-08-2025,40,90767,67706,679,Master,Self-employed,Urban,0
+19-07-2024,28,81519,24751,,PhD,Salaried,Semiurban,1
+26-04-2026,58,105054,36217,695,High School,Salaried,Semiurban,1
+20-07-2026,49,81077,121310,,Bachelor,Salaried,Rural,1
+10-02-2025,52,30415,121391,699,Master,Salaried,Urban,0
+02-04-2024,25,63527,114708,577,Bachelor,Salaried,Semiurban,0
+28-04-2026,35,39216,174639,672,Bachelor,Salaried,Semiurban,0
+06-06-2026,55,53598,15000,728,PhD,Salaried,Urban,1
+21-05-2025,58,,137817,558,PhD,Salaried,Urban,1
+02-08-2025,40,79026,190265,610,Master,Salaried,Urban,0
+11-08-2024,57,49624,69250,737,,Salaried,Urban,1
+08-03-2024,58,42698,102909,698,Bachelor,Self-employed,Urban,1
+02-08-2026,38,65721,86120,707,Bachelor,Salaried,Semiurban,0
+27-04-2025,61,38236,79754,801,Bachelor,Salaried,Semiurban,1
+01-10-2024,33,50235,105318,710,Bachelor,Self-employed,Urban,0
+24-11-2025,31,71864,184237,723,Bachelor,Self-employed,Urban,0
+27-01-2024,51,90417,202682,850,Bachelor,Salaried,Urban,0
+20-03-2024,49,78393,104883,666,Bachelor,Salaried,Semiurban,0
+30-08-2024,27,18000,205728,628,,Salaried,Urban,0
+26-03-2025,58,71696,121601,708,Bachelor,Salaried,Semiurban,1
+01-01-2025,29,66585,198916,709,Bachelor,Self-employed,Urban,0
+06-07-2024,57,74106,,646,High School,Unemployed,Urban,1
+17-12-2024,21,100557,125898,613,High School,Salaried,Rural,0
+29-11-2024,56,19609,136446,830,Master,Self-employed,Urban,0
+08-06-2025,56,51996,263048,701,Bachelor,Salaried,Urban,0
+16-07-2025,56,78000,158308,632,,Salaried,Urban,0
+02-06-2026,50,30205,88173,740,Master,Self-employed,Rural,0
+17-03-2026,42,97471,163605,673,,Salaried,Semiurban,0
+19-10-2024,52,73104,103718,664,High School,Salaried,Semiurban,1
+21-06-2026,33,83625,97961,717,Bachelor,Salaried,Rural,1
+04-06-2025,56,52439,160887,596,High School,Unemployed,Urban,0
+06-07-2024,46,82903,121399,703,Master,Salaried,Rural,1
+06-12-2024,41,88506,132536,804,Bachelor,Salaried,Urban,1
+11-01-2026,43,70123,120629,710,High School,Salaried,Semiurban,1
+01-04-2026,46,70157,135146,656,High School,Salaried,Semiurban,1
+09-01-2025,22,70948,139123,647,Bachelor,Salaried,Urban,0
+06-06-2024,27,,32836,653,High School,Self-employed,Rural,1
+10-07-2024,32,61754,149996,663,Master,Self-employed,Urban,0
+13-04-2024,26,61645,75809,655,High School,Self-employed,Rural,0
+29-11-2025,40,73435,55097,740,Bachelor,Self-employed,Urban,1
+17-05-2025,51,86996,117371,567,Bachelor,Salaried,Semiurban,0
+27-03-2025,50,41712,123779,736,Bachelor,Salaried,Rural,1
+02-11-2025,42,62250,88792,655,High School,Salaried,Urban,0
+08-04-2026,59,97592,157396,705,Master,Salaried,Rural,0
+06-03-2026,46,,59602,607,Master,Unemployed,Semiurban,0
+17-05-2024,24,46910,101688,766,High School,Self-employed,Semiurban,1
+12-08-2025,55,69451,93681,761,High School,Unemployed,Urban,1
+01-06-2026,46,83576,117904,742,Master,Salaried,Semiurban,0
+12-02-2026,49,,132549,582,Bachelor,Salaried,Semiurban,0
+25-11-2024,46,94237,74645,734,High School,Salaried,Semiurban,1
+27-01-2025,45,83849,152593,706,High School,Salaried,Urban,1
+09-06-2026,25,83520,122835,576,Master,Salaried,,0
+02-02-2024,46,77191,34862,678,Master,Salaried,Rural,1
+09-06-2025,56,116208,31863,704,Bachelor,Salaried,Urban,1
+26-04-2024,34,60486,119446,716,PhD,Unemployed,Semiurban,0
+13-06-2026,48,20923,110056,,Bachelor,Salaried,Rural,0
+08-02-2024,22,100294,115346,699,Bachelor,Salaried,Urban,1
+24-01-2024,36,54931,118741,776,Bachelor,Self-employed,Urban,1
+24-11-2024,40,67373,130150,760,Bachelor,Salaried,Semiurban,1
+19-07-2024,65,93810,,494,High School,Unemployed,Urban,0
+10-05-2025,30,29750,70000,659,High School,Self-employed,Semiurban,1
+26-10-2024,33,37464,67261,669,Bachelor,Salaried,Semiurban,0
+22-12-2024,39,29772,70800,566,Master,Self-employed,Semiurban,0
+18-07-2025,65,47529,133001,686,High School,Self-employed,Urban,0
+14-07-2025,59,74672,176023,761,Bachelor,Self-employed,Semiurban,1
+23-07-2026,22,76532,100590,,Bachelor,Self-employed,Semiurban,0
+25-04-2025,31,71078,15000,702,Bachelor,Self-employed,Urban,1
+18-07-2025,57,33919,43320,620,Master,Salaried,Semiurban,1
+08-11-2025,23,18000,82513,636,Master,Salaried,Rural,0
+23-06-2024,59,66196,94902,776,Master,,Semiurban,1
+28-10-2025,33,54621,101623,645,High School,Unemployed,Semiurban,0
+11-05-2026,62,75106,121736,710,Bachelor,Salaried,Urban,1
+14-11-2024,34,80443,105971,558,Bachelor,Self-employed,Urban,1
+27-06-2024,,68041,167220,801,High School,,Urban,1
+12-12-2024,50,81723,89579,719,High School,Self-employed,Urban,1
+02-10-2024,26,70043,81196,668,High School,Unemployed,,0
+08-08-2025,46,76661,141549,717,Bachelor,Salaried,Urban,0
+13-05-2026,43,49497,50896,588,Bachelor,Salaried,,0
+19-08-2025,56,61049,137536,757,High School,Salaried,Urban,1
+05-05-2024,65,69329,124615,659,,Salaried,Urban,0
+10-11-2024,50,83052,113365,667,PhD,Salaried,Semiurban,1
+20-11-2025,39,56338,191472,648,High School,Salaried,Urban,0
+26-11-2024,39,,92001,642,PhD,Salaried,Rural,0
+09-08-2025,39,59152,212713,725,High School,Salaried,Rural,0
+25-11-2025,57,62414,109856,697,PhD,Salaried,Rural,1
+25-11-2024,35,,62534,,PhD,Self-employed,,0
+09-10-2025,28,21153,123146,679,High School,Self-employed,Rural,0
+02-02-2025,36,36478,71569,713,Master,Self-employed,Urban,0
+15-05-2024,22,32392,86171,653,PhD,Self-employed,Rural,0
+07-01-2025,25,18000,137866,825,Master,Self-employed,Semiurban,1
+17-03-2025,25,50078,145001,578,PhD,Salaried,Urban,0
+03-01-2024,55,81488,92002,762,Bachelor,Salaried,Urban,1
+11-06-2026,53,58733,164433,769,High School,Salaried,Urban,1
+11-06-2025,52,69351,172088,625,Master,Salaried,Urban,0
+06-02-2024,41,88963,184634,825,Bachelor,Salaried,Rural,1
+17-05-2026,53,94209,143824,745,Bachelor,Self-employed,,0
+05-05-2026,28,63479,181354,743,Bachelor,Self-employed,Rural,1
+13-01-2024,61,94779,35364,682,Bachelor,Salaried,Urban,0
+12-06-2024,43,,105694,666,High School,Salaried,Semiurban,0
+29-12-2024,63,46577,80985,666,Master,Salaried,Urban,0
+22-05-2025,27,51923,125365,705,High School,Self-employed,Semiurban,1
+26-12-2025,43,32428,94285,,Master,Self-employed,Urban,0
+28-02-2025,52,45461,112523,692,Master,Salaried,Urban,0
+03-09-2025,43,57124,204698,621,Bachelor,Salaried,Semiurban,1
+11-01-2024,41,82679,112363,734,Bachelor,Salaried,Urban,1
+20-10-2025,28,102857,138621,740,Bachelor,Salaried,Semiurban,1
+04-07-2026,38,34592,109548,723,PhD,Self-employed,Semiurban,1
+10-06-2025,,73642,123407,728,Master,Self-employed,Urban,0
+30-03-2025,34,42108,120271,662,Bachelor,Salaried,Rural,0
+24-10-2024,51,75443,140175,620,High School,Salaried,Semiurban,1
+12-08-2026,49,62116,172439,624,High School,Salaried,Rural,1
+03-02-2024,48,24720,194133,574,Bachelor,Salaried,Semiurban,1
+13-10-2024,,85423,133933,695,PhD,Salaried,Semiurban,1
+18-05-2024,64,51690,146530,675,Master,Salaried,Semiurban,0
+16-05-2026,24,53254,68211,651,High School,Unemployed,Rural,0
+27-04-2025,36,41465,116046,488,Master,Salaried,Semiurban,1
+11-07-2026,26,50606,162313,,Bachelor,Salaried,Urban,1
+27-10-2025,36,74414,158969,753,Master,Salaried,Urban,1
+10-07-2025,64,60837,129522,637,High School,Salaried,Semiurban,0
+01-06-2025,37,72231,159888,703,Bachelor,Self-employed,Urban,0
+21-07-2024,61,72962,142085,590,PhD,Salaried,Urban,1
+16-07-2025,43,94055,174014,774,Bachelor,Self-employed,Urban,1
+16-11-2025,52,57459,133021,671,Master,Self-employed,Semiurban,1
+23-08-2026,41,32509,103994,699,PhD,Salaried,Urban,0
+02-07-2025,32,88479,135113,831,High School,Salaried,Semiurban,1
+27-07-2026,55,57707,15000,779,High School,Unemployed,Rural,1
+02-08-2026,64,89521,137230,660,Master,Salaried,Rural,0
+06-06-2025,32,73434,15000,641,Bachelor,Salaried,Urban,1
+15-03-2025,56,62115,42444,659,High School,Unemployed,Semiurban,0
+22-05-2024,32,72673,140330,713,Bachelor,Self-employed,Semiurban,0
+25-09-2024,53,107922,141489,673,Master,Salaried,Semiurban,0
+29-05-2026,56,110694,67691,,Bachelor,Salaried,Semiurban,1
+18-05-2024,41,66526,87955,775,Bachelor,Salaried,Urban,0
+01-02-2025,54,68524,181674,673,,Self-employed,Rural,0
+29-11-2025,33,88677,98219,829,Bachelor,Salaried,Urban,1
+28-08-2024,24,46395,220931,686,Master,Salaried,Rural,0
+01-09-2026,25,,119914,796,Bachelor,Self-employed,Semiurban,1
+11-10-2025,41,64431,138362,703,PhD,Unemployed,Urban,0
+29-01-2024,61,71906,192759,743,Master,Self-employed,Semiurban,0
+04-09-2024,26,46666,,633,High School,Salaried,Urban,0
+10-01-2026,41,30030,74895,625,Master,Salaried,Rural,0
+13-05-2026,52,19394,115062,,Bachelor,Unemployed,Semiurban,0
+15-07-2026,30,40418,118398,744,High School,Unemployed,Urban,0
+01-05-2026,53,,58587,683,High School,Salaried,Urban,0
+15-03-2024,34,58550,108488,596,Master,Self-employed,Rural,0
+30-12-2025,57,107619,86601,592,High School,Salaried,Urban,1
+20-04-2024,47,89332,161596,587,Bachelor,Salaried,Rural,0
+17-03-2024,45,43834,121558,565,High School,Salaried,Rural,0
+22-11-2025,28,72650,107274,687,Bachelor,Salaried,Semiurban,1
+23-04-2025,41,56044,115222,753,Bachelor,,Urban,1
+09-10-2025,59,58744,130040,679,Bachelor,Self-employed,Semiurban,1
+01-05-2026,21,69077,147757,533,Bachelor,Salaried,Rural,0
+09-03-2024,55,78622,75013,668,High School,Salaried,Urban,1
+11-06-2025,43,57536,73129,669,Bachelor,Salaried,Urban,0
+14-04-2026,53,88405,169711,816,Bachelor,Salaried,Urban,1
+16-03-2025,50,39877,101445,585,Master,Salaried,Urban,1
+07-06-2025,40,65139,56242,655,High School,Salaried,Semiurban,0
+12-05-2025,34,122149,139972,791,High School,Salaried,Semiurban,1
+26-06-2026,49,69908,140852,709,High School,Self-employed,Semiurban,1
+19-02-2024,27,96531,51118,717,Bachelor,Unemployed,Urban,0
+27-05-2026,47,67013,130327,687,Bachelor,Salaried,Urban,0
+27-03-2026,25,77777,153101,701,Master,Unemployed,Urban,0
+23-03-2026,50,63751,136847,731,Bachelor,Unemployed,Rural,0
+16-02-2025,49,,148439,627,Bachelor,Self-employed,Semiurban,0
+30-05-2025,24,47851,56808,737,Bachelor,Self-employed,Urban,0
+03-01-2025,55,74467,134897,591,High School,Self-employed,Rural,0
+08-09-2024,39,46266,106382,701,Bachelor,Self-employed,Urban,1
+25-05-2026,56,79643,98274,692,Bachelor,Self-employed,Urban,0
+20-05-2025,22,88876,159175,640,Bachelor,Salaried,Urban,0
+24-12-2025,29,73064,186567,679,High School,Unemployed,Rural,0
+10-04-2024,43,58703,200747,640,Master,Salaried,Semiurban,1
+27-02-2026,29,74987,179166,610,PhD,Self-employed,Semiurban,1
+20-10-2025,35,58209,115062,657,High School,Salaried,Urban,0
+24-09-2026,50,85582,135872,608,Bachelor,Salaried,Urban,0
+13-05-2024,27,24709,154507,701,Master,Salaried,Semiurban,1
+24-06-2025,51,57617,125453,605,Bachelor,Salaried,Urban,0
+26-05-2025,25,21202,125884,726,Master,Salaried,Rural,0
+22-06-2025,28,32109,157069,603,Bachelor,Salaried,Rural,0
+24-02-2024,47,95005,117332,643,PhD,Salaried,Semiurban,1
+18-04-2025,56,84694,87182,639,PhD,Salaried,Semiurban,1
+26-10-2024,28,49171,101349,766,High School,Salaried,Rural,0
+09-09-2025,34,31945,148526,701,Bachelor,Unemployed,Semiurban,0
+20-08-2024,62,18000,120135,666,Bachelor,Salaried,Semiurban,1
+11-03-2025,,53043,135309,712,High School,Salaried,Rural,0
+12-09-2025,47,118249,150154,543,Bachelor,Salaried,Urban,0
+05-03-2024,41,74567,103132,677,PhD,Salaried,Rural,1
+25-02-2026,36,52689,154031,810,High School,Salaried,Urban,1
+16-12-2025,48,75232,137048,689,Bachelor,Self-employed,Semiurban,0
+27-02-2024,47,30659,64433,684,Master,Unemployed,Rural,0
+05-03-2024,34,58459,184904,716,Bachelor,Salaried,Semiurban,1
+30-04-2026,22,67189,97466,738,Bachelor,Self-employed,Semiurban,1
+10-10-2024,27,,45521,550,PhD,Salaried,Semiurban,1
+10-05-2026,64,82398,72973,571,Bachelor,,Urban,1
+14-05-2025,39,72582,74053,694,High School,Salaried,Urban,0
+08-12-2024,42,79703,122348,634,High School,Salaried,Urban,1
+30-09-2024,42,49856,107677,765,PhD,Salaried,Semiurban,1
+21-10-2025,56,84752,104843,660,Bachelor,Self-employed,Semiurban,0
+19-04-2024,23,100837,147887,554,Bachelor,Self-employed,Urban,0
+06-02-2025,24,43657,135294,598,High School,Salaried,Rural,0
+11-12-2024,33,45471,134222,,Bachelor,Salaried,Urban,0
+03-06-2024,42,94387,138442,665,PhD,Salaried,Semiurban,1
+18-12-2024,51,60790,147726,668,Bachelor,Salaried,Semiurban,0
+12-06-2025,43,95884,25142,652,PhD,Salaried,Urban,1
+08-11-2025,40,55264,103600,750,Bachelor,Self-employed,Semiurban,0
+27-03-2024,63,97011,21891,758,Bachelor,Unemployed,Semiurban,1
+22-05-2026,28,67893,121623,669,Master,Salaried,Urban,1
+28-05-2026,46,70681,119792,541,Bachelor,Salaried,Rural,0
+22-11-2025,45,99424,,720,Bachelor,Self-employed,Rural,0
+13-07-2026,42,57041,173444,716,Master,Self-employed,Semiurban,0
+03-03-2025,57,44295,129125,700,Bachelor,Salaried,Rural,1
+01-04-2026,33,55132,97484,744,Bachelor,Salaried,Rural,1
+28-12-2025,63,74951,141832,604,PhD,Self-employed,,0
+16-07-2025,35,30553,96244,811,High School,Self-employed,Semiurban,1
+28-06-2024,45,79024,119937,618,,,Semiurban,1
+11-07-2025,44,53147,164376,729,High School,Unemployed,Urban,0
+20-06-2026,59,90252,94900,570,Bachelor,Salaried,Urban,0
+11-09-2026,40,18000,156256,620,High School,Self-employed,Urban,0
+24-03-2025,33,47696,150483,779,Master,Salaried,Semiurban,1
+04-09-2024,21,27898,77034,663,High School,Salaried,Rural,0
+17-01-2026,37,46823,163825,735,Master,Salaried,Rural,1
+16-03-2024,58,70449,151435,695,Bachelor,Salaried,Urban,1
+31-05-2024,21,61057,124587,673,Bachelor,Salaried,Urban,1
+15-07-2025,61,59426,85695,769,Bachelor,Salaried,Semiurban,1
+17-09-2026,45,61498,81336,665,Master,Salaried,Semiurban,0
+24-11-2024,27,69475,95805,564,Bachelor,Salaried,Rural,0
+19-03-2025,34,42812,144417,628,Bachelor,Self-employed,Rural,0
+18-11-2024,45,80551,76997,716,Master,Self-employed,Rural,1
+16-03-2025,35,79579,139688,706,Bachelor,Self-employed,Rural,1
+08-01-2024,25,73471,64121,578,High School,Salaried,Rural,0
+17-08-2025,50,77244,110817,633,,Salaried,Semiurban,0
+19-08-2025,51,71521,124934,642,Bachelor,Unemployed,Urban,0
+11-11-2024,26,109772,230031,656,High School,Salaried,Urban,1
+21-09-2024,33,63084,58021,591,Bachelor,Salaried,Urban,1
+31-01-2026,31,58244,186241,639,High School,Unemployed,Urban,0
+06-07-2024,50,48422,126743,633,High School,Unemployed,Urban,0
+17-02-2024,53,42290,138503,,Master,Salaried,Rural,1
+10-02-2024,53,37622,125326,733,High School,Self-employed,Urban,0
+31-05-2026,63,45446,140013,671,Master,Salaried,Rural,0
+30-12-2024,55,63445,113084,655,PhD,Self-employed,Rural,0
+11-04-2024,35,,185432,689,Bachelor,Salaried,Semiurban,1
+28-05-2026,25,66125,99459,627,Master,Salaried,Semiurban,0
+28-05-2024,48,48158,170951,605,Master,Salaried,Urban,1
+02-12-2024,,84804,91003,619,PhD,Salaried,Semiurban,1
+21-01-2024,64,81267,117289,639,Bachelor,Self-employed,Urban,1
+10-11-2025,31,61488,71762,604,High School,Salaried,Rural,0
+30-11-2025,31,50636,,691,Bachelor,Self-employed,Urban,0
+26-01-2026,22,77065,185031,727,Bachelor,Self-employed,Urban,0
+20-09-2024,27,69135,116519,577,High School,Salaried,Semiurban,0
+24-11-2024,45,33141,111140,682,Bachelor,Self-employed,Semiurban,0
+27-07-2026,45,63504,69842,666,High School,Salaried,Semiurban,0
+01-04-2026,37,,109682,702,PhD,Salaried,Semiurban,1
+07-02-2024,34,45207,48324,679,Bachelor,Salaried,Urban,1
+22-11-2025,58,69177,78920,586,High School,,Semiurban,0
+23-03-2026,41,32994,130205,598,High School,Self-employed,Urban,0
+13-07-2025,57,94396,179356,682,High School,Unemployed,Urban,0
+01-10-2025,64,92455,246414,747,Bachelor,Self-employed,Urban,1
+01-01-2024,35,59445,93604,536,High School,Unemployed,Urban,0
+31-01-2024,30,72996,184589,702,Bachelor,Salaried,Urban,0
+05-02-2024,63,18000,130969,757,High School,Unemployed,Semiurban,0
+07-06-2024,49,39560,113194,670,Bachelor,Salaried,Urban,1
+17-09-2026,34,58537,139467,716,Bachelor,Salaried,Urban,1
+26-09-2025,48,41413,122786,634,Bachelor,Salaried,Semiurban,0
+21-02-2026,44,80717,124968,672,Bachelor,Salaried,Urban,1
+22-10-2024,61,108941,101625,575,High School,Salaried,Semiurban,0
+26-07-2026,32,39114,57085,528,High School,Salaried,Rural,0
+17-07-2024,65,46576,50537,741,High School,Salaried,Semiurban,1
+21-06-2026,63,70180,,616,Master,Salaried,Rural,1
+31-01-2024,29,100445,107548,650,PhD,Self-employed,Urban,1
+21-01-2024,28,38108,93176,590,PhD,Self-employed,Urban,0
+19-03-2024,44,70479,120383,588,Bachelor,Salaried,Semiurban,1
+02-03-2026,23,105069,155772,669,Bachelor,Salaried,Rural,0
+14-09-2024,34,28661,128116,633,Bachelor,Salaried,Rural,1
+27-03-2025,40,,90478,705,Master,,Urban,0
+16-04-2025,64,55681,175183,709,Master,Self-employed,Rural,1
+28-02-2026,65,53547,191063,701,Master,Salaried,Urban,1
+14-12-2024,27,82877,142255,696,Master,Self-employed,Urban,0
+07-01-2024,61,70317,163815,783,Bachelor,Self-employed,Urban,0
+21-01-2025,25,25951,175888,611,Master,Salaried,Rural,0
+15-10-2024,54,76339,170854,676,Master,Self-employed,Urban,0
+31-12-2025,59,52294,147634,754,Bachelor,Salaried,Rural,0
+21-01-2026,61,93038,146926,762,PhD,Self-employed,Semiurban,1
+01-04-2024,31,51193,143385,588,High School,Self-employed,Semiurban,0
+04-03-2026,61,50994,70620,,PhD,,Semiurban,1
+11-03-2024,26,76905,151533,768,Master,Self-employed,Rural,1
+11-09-2025,44,81784,58988,713,High School,Self-employed,Urban,1
+24-01-2025,42,74858,84243,693,Master,Unemployed,Urban,0
+28-10-2024,35,27917,,666,High School,Salaried,Semiurban,1
+28-04-2025,21,76837,,655,Master,Self-employed,Urban,1
+06-11-2024,55,42245,186933,699,Master,Self-employed,Urban,0
+04-03-2026,36,70176,107775,664,Bachelor,Salaried,Urban,0
+24-08-2026,50,33678,68149,677,Master,Unemployed,Urban,0
+26-03-2026,39,74819,109180,685,High School,Salaried,Urban,0
+15-03-2025,37,47255,124591,636,Bachelor,Salaried,Urban,1
+18-05-2025,60,36782,123554,715,Bachelor,Salaried,Rural,1
+23-03-2025,25,80704,171016,850,High School,Salaried,Urban,1
+04-03-2026,54,70316,103743,564,Bachelor,Self-employed,Rural,0
+06-07-2025,54,51493,135842,701,Bachelor,Salaried,,0
+13-04-2025,38,96926,75512,631,Bachelor,Salaried,Urban,0
+13-02-2025,32,55306,140264,718,Bachelor,Salaried,Semiurban,1
+10-01-2025,21,65706,120140,683,Master,Salaried,Semiurban,1
+06-07-2025,63,70916,86258,730,Bachelor,Self-employed,Semiurban,1
+19-11-2025,63,51367,109388,756,Master,Self-employed,Urban,1
+08-03-2025,31,75365,111712,693,Bachelor,Salaried,Urban,0
+17-03-2026,22,53264,107843,754,Bachelor,Salaried,Urban,0
+06-04-2026,26,55944,199710,528,Bachelor,Salaried,Semiurban,0
+05-03-2025,24,94978,115570,783,Bachelor,Salaried,Rural,1
+28-06-2026,58,42107,109025,704,Bachelor,Salaried,Semiurban,0
+22-06-2024,61,18000,25615,750,Bachelor,Salaried,Semiurban,1
+21-07-2026,27,100441,79761,601,High School,Salaried,Rural,1
+21-10-2024,54,121085,108162,626,Bachelor,Salaried,Semiurban,1
+18-07-2025,29,56084,,689,Bachelor,Salaried,Urban,0
+10-10-2024,37,22390,182177,679,Bachelor,Salaried,Rural,0
+18-03-2025,47,58169,112578,698,Master,Self-employed,Urban,1
+06-12-2024,53,58703,177980,,Bachelor,Self-employed,Urban,1
+06-12-2025,60,60822,122777,565,PhD,Salaried,Semiurban,1
+22-03-2024,23,40505,121675,743,Master,Self-employed,Rural,0
+18-04-2026,,77750,116004,681,PhD,Self-employed,Urban,1
+22-06-2026,33,76539,120171,667,Master,Salaried,Semiurban,1
+16-07-2025,34,32123,197346,584,High School,Salaried,Urban,0
+01-07-2025,65,80382,15618,713,Bachelor,Salaried,Urban,1
+30-11-2025,55,110159,29930,523,High School,Self-employed,Urban,1
+18-07-2024,35,68783,95557,722,Master,Salaried,Semiurban,1
+19-01-2026,64,57579,120654,583,Bachelor,Self-employed,Rural,0
+06-08-2024,43,61876,151055,683,Bachelor,Salaried,Urban,0
+07-11-2025,43,78536,141289,672,PhD,Salaried,Urban,1
+01-11-2024,,26925,102709,756,High School,Unemployed,Urban,0
+16-01-2026,27,68617,165857,668,Bachelor,Salaried,Urban,0
+02-03-2026,63,56410,166359,635,Master,Self-employed,Semiurban,0
+27-07-2024,21,105652,128283,647,High School,Unemployed,Semiurban,0
+09-09-2025,,61168,163320,763,Bachelor,Self-employed,Semiurban,1
+13-05-2025,31,101694,132269,715,Master,Salaried,Urban,0
+21-10-2024,33,40718,94733,655,High School,Self-employed,Semiurban,0
+11-08-2025,26,77920,151402,665,Bachelor,Salaried,Urban,0
+19-09-2026,21,72027,124978,578,Bachelor,Salaried,Urban,1
+03-01-2024,51,45881,120060,705,Master,Self-employed,Rural,0
+14-08-2026,64,68903,186283,566,High School,Self-employed,Rural,0
+05-05-2026,26,91675,15000,729,PhD,Salaried,Rural,1
+13-06-2025,34,57877,56204,688,Master,Salaried,Rural,0
+02-09-2025,43,27777,66582,835,High School,Self-employed,Semiurban,1
+04-01-2025,,64614,103653,608,Bachelor,Self-employed,Rural,0
+09-05-2024,52,45147,108543,673,Bachelor,Salaried,Semiurban,1
+25-07-2025,55,57468,52170,797,Master,Self-employed,Urban,0
+27-03-2026,47,63205,75668,757,Bachelor,Salaried,Urban,0
+19-08-2024,39,27476,81262,635,High School,Salaried,Urban,0
+18-12-2025,29,29456,230584,695,High School,Self-employed,Urban,0
+18-01-2026,59,75605,201078,680,PhD,Unemployed,Urban,0
+28-01-2026,57,53500,101471,698,Bachelor,Salaried,Semiurban,1
+06-12-2024,22,18000,103639,635,Master,Salaried,Rural,0
+27-01-2025,53,82267,68286,674,Bachelor,Salaried,,1
+20-02-2025,24,70992,34134,576,PhD,Self-employed,,1
+04-05-2026,54,49295,114740,689,High School,Salaried,Semiurban,1
+19-06-2026,58,36030,75097,709,High School,Salaried,Urban,1
+18-02-2025,26,83388,116182,665,PhD,Unemployed,Urban,0
+27-08-2026,40,72686,47991,575,PhD,Salaried,Urban,1
+24-07-2025,26,117417,85711,744,Bachelor,Salaried,Urban,1
+20-01-2025,46,74244,126688,704,Bachelor,Salaried,Urban,0
+01-01-2024,62,73529,136479,633,Bachelor,Self-employed,Rural,0
+03-09-2025,24,61328,138786,662,Bachelor,Salaried,Rural,0
+06-10-2025,38,82969,60578,582,High School,Salaried,Semiurban,1
+26-08-2026,64,78752,158461,613,Master,Salaried,Urban,0
+19-12-2025,34,92538,83990,645,Bachelor,Self-employed,Rural,0
+30-01-2024,26,53531,148479,760,Master,Self-employed,Semiurban,1
+21-07-2025,42,55421,119521,638,High School,Salaried,Urban,0
+12-01-2026,43,54460,58063,722,High School,Salaried,Semiurban,1
+11-05-2025,50,82398,105771,645,Master,Self-employed,Semiurban,1
+05-03-2025,35,97964,136441,696,Bachelor,Salaried,Semiurban,1
+20-03-2026,64,54906,147583,671,Master,,Urban,0
+03-09-2025,44,55655,113656,737,High School,Salaried,Semiurban,1
+12-11-2025,33,71910,188930,645,PhD,Salaried,Urban,0
+09-04-2025,64,59593,165338,578,Master,Salaried,Urban,0
+05-10-2024,62,85945,108451,590,Master,Salaried,Urban,0
+03-06-2025,43,18000,153755,645,High School,Salaried,Rural,0
+17-08-2026,22,46812,207021,599,Bachelor,Salaried,Urban,0
+25-08-2025,47,47787,208222,707,Bachelor,Self-employed,Urban,1
+08-12-2025,45,18000,64740,650,Bachelor,Salaried,Urban,1
+04-05-2024,27,43800,78306,834,Bachelor,Salaried,Rural,0
+14-09-2026,49,44867,186821,567,High School,Self-employed,Semiurban,0
+01-09-2024,58,60576,72377,,Bachelor,Salaried,Rural,1
+29-08-2026,25,89485,60486,607,Bachelor,Self-employed,Urban,0
+21-03-2025,53,59609,98121,648,Bachelor,Salaried,Urban,0
+07-07-2026,27,42322,138910,689,High School,Self-employed,Semiurban,0
+10-06-2026,54,63747,115392,529,Bachelor,Salaried,Urban,0
+25-01-2026,39,88082,90725,695,Bachelor,Salaried,Rural,1
+05-07-2026,21,43529,89660,804,Bachelor,Salaried,Rural,1
+01-09-2025,64,44967,87945,651,Bachelor,Salaried,Semiurban,0
+28-04-2026,28,77288,80422,697,Bachelor,Salaried,Rural,0
+21-06-2024,47,60126,222673,747,Master,Self-employed,Semiurban,1
+11-03-2024,29,79245,133388,669,Bachelor,Self-employed,Urban,1
+27-06-2025,62,,159904,642,Bachelor,Salaried,Semiurban,0
+20-03-2026,54,80437,97992,532,PhD,Self-employed,Urban,0
+04-02-2026,57,42228,111632,722,Bachelor,Self-employed,Rural,0
+11-06-2025,40,64734,87890,673,Master,Self-employed,Urban,0
+04-06-2025,42,60365,15000,614,Master,Self-employed,Urban,1
+01-09-2025,49,38250,57990,688,High School,Self-employed,Semiurban,0
+18-05-2026,56,30603,38522,642,Bachelor,Salaried,Urban,1
+21-04-2026,59,80086,18760,646,Master,Self-employed,Urban,1
+19-04-2024,21,57279,66209,719,PhD,,Semiurban,0
+18-08-2025,50,42510,179623,593,Bachelor,Salaried,Urban,1
+15-01-2025,25,62884,118000,748,High School,Salaried,Semiurban,1
+10-03-2026,33,89816,178075,589,Bachelor,Salaried,,0
+20-05-2025,58,18000,138494,637,High School,Unemployed,Urban,0
+18-09-2026,32,32074,155215,805,Master,Salaried,Urban,1
+08-03-2025,56,44696,79460,753,Bachelor,Self-employed,Rural,1
+10-11-2025,41,97146,143578,686,Master,Self-employed,Rural,0
+18-04-2024,31,71217,152792,619,Master,Unemployed,Urban,0
+21-07-2026,36,81881,94051,646,Bachelor,Salaried,Rural,0
+02-06-2024,44,39916,145179,,Bachelor,Self-employed,Semiurban,0
+13-01-2025,55,40370,145478,682,Master,Self-employed,Semiurban,0
+17-04-2026,48,74852,95270,674,Master,Salaried,Semiurban,0
+25-08-2026,62,66282,69475,678,Master,Self-employed,Semiurban,0
+29-04-2025,60,77072,66714,666,High School,Salaried,Rural,0
+29-04-2025,54,60871,123893,586,Bachelor,Self-employed,Semiurban,0
+18-02-2024,48,71119,134715,646,High School,Salaried,Semiurban,1
+05-09-2026,34,68479,84336,739,Master,Salaried,Urban,1
+17-01-2024,39,82111,121196,591,Bachelor,Salaried,Urban,1
+27-01-2024,26,,145674,668,Bachelor,Salaried,Semiurban,0
+18-04-2025,37,29363,147819,627,High School,Salaried,Urban,0
+04-01-2024,62,18000,189835,687,,Self-employed,Urban,0
+13-06-2024,40,87038,177464,655,Master,Salaried,Urban,0
